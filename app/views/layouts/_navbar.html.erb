@@ -1,0 +1,22 @@
+
+<nav class="navbar">
+  <div class="navbar-container">
+    <div class="navbar-brand">
+      <%= link_to "LoginTaskApp", root_path %>
+    </div>
+    <ul class="navbar-links">
+      <% if logged_in? %>
+        <li><%= link_to "Task list", tasks_path %></li>
+        <li><%= link_to "Member Information", user_path(current_user) %></li>
+        <li><%= link_to "Log out",
+            logout_path,
+            data: { turbo_method: :delete } %>
+        </li>
+      <% else %>
+        <li><%= link_to "Login", root_path  %></li>
+        <li><%= link_to "Member Registration", new_user_path %></li>
+      <% end %>
+    </ul>
+  </div>
+</nav>
+<hr>

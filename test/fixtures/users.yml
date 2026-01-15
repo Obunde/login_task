@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  username: MyString
+  email: MyString
+  age: 1
+  is_superuser: false
+  is_staff: false
+  is_active: false
+  date_joined: 2026-01-15 00:00:19
+  password_digest: MyString
+
+two:
+  username: MyString
+  email: MyString
+  age: 1
+  is_superuser: false
+  is_staff: false
+  is_active: false
+  date_joined: 2026-01-15 00:00:19
+  password_digest: MyString

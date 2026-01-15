@@ -1,0 +1,14 @@
+<div class="account-details-container">
+  <h2>Member Information Details Page</h2>
+
+  <div class="account-info">
+    <p><strong>User Name:</strong> <%= @user.username %></p>
+    <p><strong>Email address:</strong> <%= @user.email %></p>
+    <p><strong>Age:</strong> <%= @user.age %></p>
+  </div>
+
+  <div class="account-actions">
+    <%= link_to "Edit", edit_user_path(@user), class: "account-link" %> |
+    <%= link_to "Change Password", edit_password_user_path(@user), class: "account-link" %>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+<div class="form-container">
+  <h2>Member Information Edit Page</h2>
+
+  <%= form_with(model: @user, local: true) do |form| %>
+    <%= form.label :username, "username" %>
+    <%= form.text_field :username %>
+
+    <%= form.label :email, "Email address" %>
+    <%= form.email_field :email %>
+
+    <%= form.label :age, "age" %>
+    <%= form.number_field :age %>
+
+    <%= form.submit "Update" %>
+  <% end %>
+
+  <div class="account-actions">
+    <%= link_to "Return", tasks_path, class: "account-link" %> |
+    <%= link_to "Delete", unsubscribe_user_path(@user), class: "account-link" %>
+  </div>
+</div>
